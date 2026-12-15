@@ -16,7 +16,24 @@
 </head>
 <body>
 
-<header class="band hero">
+<a class="skip" href="#apply">Skip to the application</a>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+<nav class="topnav" aria-label="Page sections">
+<div class="nav-in">
+<a class="brand" href="#top"><img src="assets/masa-logo.png" alt="" width="36" height="36"><span><b>Startup Cohort 1</b><small>MMPL × MASA Forum</small></span></a>
+<button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks"><span class="sr">Menu</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<ul class="links" id="navLinks">
+<li><a href="#tracks">Tracks</a></li>
+<li><a href="#selection">Selection</a></li>
+<li><a href="#dates">Key dates</a></li>
+<li><a href="#tips">Tips</a></li>
+<li><a href="#about">About MASA</a></li>
+<li><a class="btn nav-cta" href="#apply">Apply now</a></li>
+</ul>
+</div>
+</nav>
+
+<header class="band hero" id="top">
 <div class="wrap">
 <div>
 <img class="logo" src="assets/masa-logo.png" alt="MASA Forum" width="84" height="84">
@@ -62,7 +79,7 @@
 </div>
 </header>
 
-<section class="band soft">
+<section class="band soft" id="tracks">
 <div class="wrap">
 <h2>Your track is set by your revenue</h2>
 <p class="lead">All three tracks start the same week and meet online once a week. We place you based on your revenue over the last 12 months, and confirm it on your selection call.</p>
@@ -74,7 +91,7 @@
 </div>
 </section>
 
-<section class="band">
+<section class="band" id="selection">
 <div class="wrap two">
 <div>
 <h2>How selection works</h2>
@@ -87,7 +104,7 @@
 <li><div><b>A decision within 24 hours</b><span>We email you a decision within a day of your interview. If you're accepted, sign the program agreement and pay the first instalment to secure your seat in your track.</span></div></li>
 </ol>
 </div>
-<div>
+<div id="dates">
 <h2>Key dates</h2>
 <ul class="dates">
 <li><time>Sun 20 Dec, 11:59 pm</time><span><b>Deadline to start in week 1</b></span></li>
@@ -102,13 +119,25 @@
 </div>
 </section>
 
-<section class="band soft">
+<section class="band soft" id="tips">
 <div class="wrap">
 <h2>Tips for a strong application</h2>
 <div class="fit">
 <div><h3>Be specific</h3><ul><li>"120 paying shops in Pune, growing 18% a month" beats "strong traction"</li><li>Name your customer, and say exactly what problem you solve for them</li><li>Use numbers wherever you have them</li></ul></div>
 <div><h3>Be brief</h3><ul><li>Write the way you'd explain your startup to a smart friend</li><li>Leave out buzzwords and long market-size claims</li><li>A short, clear answer beats a long one</li></ul></div>
 <div><h3>Be honest</h3><ul><li>Early is fine: we take founders from validated idea to growth</li><li>Tell us what isn't working, and what you're doing about it</li><li>Apply even if you don't think you're ready</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="about">
+<div class="wrap about">
+<img src="assets/masa-logo.png" alt="MASA Forum logo" width="120" height="120">
+<div>
+<p class="kick">About MASA Forum</p>
+<h2>MSME &amp; Startups Accelerator</h2>
+<p class="lead">MASA Forum is a DPIIT-registered platform dedicated to accelerating the growth of MSMEs and startups across Bharat. It brings founders, MSME owners, investors and professionals together through networking, knowledge sharing and growth opportunities, with city chapters and a member community.</p>
+<a class="btn ghost" href="https://masaforum.com" target="_blank" rel="noopener">Visit masaforum.com <span aria-hidden="true">↗</span></a>
 </div>
 </div>
 </section>
@@ -234,10 +263,11 @@
 
 <footer class="band" style="background:var(--navy9);color:#d8deef">
 <div class="wrap"><p style="margin:0 0 6px"><b style="color:#fff">Questions?</b> Helpline: <a href="tel:+919691415416" style="color:#ecd08c">+91 96914 15416</a> · <a href="mailto:connect@masaforum.com" style="color:#ecd08c">connect@masaforum.com</a></p>
-<p style="margin:0">Rahul Aulak, Program Lead · rahul@masaforum.com · <a href="https://masaforum.com" style="color:#ecd08c">masaforum.com</a></p></div>
+<p style="margin:0">Rahul Aulak, Program Lead · rahul@masaforum.com · <a href="https://masaforum.com" target="_blank" rel="noopener" style="color:#ecd08c">masaforum.com</a></p></div>
 </footer>
 
 <script src="config.js"></script>
 <script src="app.js"></script>
+<script src="nav.js"></script>
 </body>
 </html>

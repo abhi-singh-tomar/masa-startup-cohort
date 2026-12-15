@@ -15,6 +15,7 @@ Payment is deliberately NOT on this page. The team contacts startups later and t
 | File | Role |
 |---|---|
 | `index.html`, `styles.css`, `app.js` | Page, form validation, draft saving, uploads |
+| `nav.js` | Sticky top navbar, scroll progress bar, active section link, mobile menu |
 | `config.js` | `endpoint` (Apps Script `/exec` URL) and deadlines |
 | `apps-script/Code.gs` | Backend. Runs inside the Google Sheet. Editing it here does not change the live one |
 | `.htaccess` | HTTPS redirect, and hides repo-only files from the website |

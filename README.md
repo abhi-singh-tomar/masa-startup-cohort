@@ -4,7 +4,7 @@ Founders apply on a static page. Each application becomes a row in a Google Shee
 
 | File | What it is |
 |---|---|
-| `index.html`, `styles.css`, `app.js` | The page |
+| `index.html`, `styles.css`, `app.js`, `nav.js` | The page |
 | `config.js` | Deadlines and the Google Apps Script URL |
 | `apps-script/Code.gs` | The backend. It runs inside the Google Sheet, not on Hostinger |
 | `.htaccess` | HTTPS redirect, and keeps repo-only files off the site |

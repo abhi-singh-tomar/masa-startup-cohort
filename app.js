@@ -20,7 +20,7 @@
     $('apply').hidden = true;
     $('closed').hidden = false;
     $('deadlineChip').textContent = 'Applications closed';
-    document.querySelector('.hero .btn').hidden = true;
+    document.querySelectorAll('.hero .btn, .nav-cta').forEach(b => { b.hidden = true; });
   } else if (now > Date.parse(CONFIG.week1Deadline)) {
     $('deadlineChip').textContent = 'Final deadline: Sun 3 Jan';
   }

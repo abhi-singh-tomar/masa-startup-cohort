@@ -90,3 +90,39 @@ input[type=file]:focus-visible{outline:3px solid var(--gold-line);outline-offset
 .uploads{margin:0 0 16px;padding-left:18px}
 .btn:disabled{opacity:.65;cursor:default}
 input:focus,select:focus,textarea:focus{border-color:var(--navy)}
+/* ---------- Top bar: progress, navigation ---------- */
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+[id]{scroll-margin-top:84px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;z-index:60;background:var(--navy);color:#fffcf5;padding:10px 14px;border-radius:8px}
+.skip:focus{top:12px}
+.progress{position:fixed;inset:0 0 auto;height:3px;z-index:55;pointer-events:none}
+.progress span{display:block;height:100%;background:linear-gradient(90deg,#c99a3d,#ecd08c);transform-origin:0 50%;transform:scaleX(0)}
+.topnav{position:sticky;top:0;z-index:50;background:rgba(255,252,245,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+.topnav.scrolled{border-color:var(--line);box-shadow:0 6px 20px -14px rgba(18,34,79,.35)}
+.nav-in{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px);min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy9)}
+.brand img{border-radius:50%;flex:none}
+.brand b{display:block;font:700 16px Fraunces,serif;line-height:1.1}
+.brand small{display:block;font-size:12px;color:var(--mute);font-weight:500}
+.links{display:flex;align-items:center;gap:4px;margin:0;padding:0;list-style:none}
+.links a:not(.btn){position:relative;display:block;padding:10px 12px;color:var(--navy);text-decoration:none;font-weight:500;font-size:15px;border-radius:8px}
+.links a:not(.btn)::after{content:'';position:absolute;left:12px;right:12px;bottom:4px;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:0 50%;transition:transform .25s}
+.links a:not(.btn):hover::after,.links a.active::after{transform:scaleX(1)}
+.links a.active{color:var(--navy9);font-weight:700}
+.links a:focus-visible{outline:3px solid var(--gold-line);outline-offset:2px}
+.nav-cta{min-height:42px;padding:0 18px;margin-left:8px;font-size:15px}
+.menu{display:none;width:44px;height:44px;place-items:center;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--navy);cursor:pointer}
+@media(max-width:900px){
+  .menu{display:grid}
+  .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:8px max(5vw,16px) 16px;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 16px 30px -20px rgba(18,34,79,.4);display:none}
+  .links.open{display:flex}
+  .links a:not(.btn){padding:13px 4px;border-bottom:1px solid var(--line);border-radius:0}
+  .links a:not(.btn)::after{left:4px;right:auto;width:28px;bottom:8px}
+  .nav-cta{margin:12px 0 0}
+}
+/* ---------- About MASA ---------- */
+.about{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,4vw,40px)}
+.about img{border-radius:50%;box-shadow:0 14px 30px -16px rgba(18,34,79,.5)}
+@media(max-width:600px){.about{grid-template-columns:minmax(0,1fr)}.about img{width:88px;height:88px}}
