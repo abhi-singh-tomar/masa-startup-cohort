@@ -15,7 +15,7 @@ Payment is deliberately NOT on this page. The team contacts startups later and t
 | File | Role |
 |---|---|
 | `index.html`, `styles.css`, `app.js` | Page, form validation, draft saving, uploads |
-| `config.js` | `endpoint` (Apps Script `/exec` URL, **still empty**) and deadlines |
+| `config.js` | `endpoint` (Apps Script `/exec` URL) and deadlines |
 | `apps-script/Code.gs` | Backend. Runs inside the Google Sheet. Editing it here does not change the live one |
 | `.htaccess` | HTTPS redirect, and hides repo-only files from the website |
 
@@ -28,8 +28,8 @@ Payment is deliberately NOT on this page. The team contacts startups later and t
 ## Status
 - [x] Page and backend written. Tested only against a mock of Google's services, not the real ones
 - [x] Code pushed to `main`
-- [ ] User pastes `Code.gs` into the sheet (Extensions > Apps Script), runs `setup`, deploys as Web app (Execute as: Me, Access: Anyone)
-- [ ] Put the `/exec` URL in `config.js`, commit, push
+- [x] User pastes `Code.gs` into the sheet (Extensions > Apps Script), runs `setup`, deploys as Web app (Execute as: Me, Access: Anyone)
+- [x] Put the `/exec` URL in `config.js`, commit, push (doGet answers ok)
 - [ ] Create the subdomain in Hostinger and connect this repo through hPanel > Git, with auto-deploy and SSL
 - [ ] One real test application with a document. Check the row, the folder and both emails, then delete the test data
 - [ ] Recommended: make the repo private (Hostinger then needs its SSH key added under the repo's Deploy keys)
