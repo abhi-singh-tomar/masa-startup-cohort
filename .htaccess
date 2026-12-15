@@ -5,7 +5,7 @@ RewriteCond %{HTTP:X-Forwarded-Proto} !=https
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 
 # Files that belong in the repo, not on the website
-RedirectMatch 404 ^/(\.git|apps-script|README\.md)
+RedirectMatch 404 ^/(\.git|apps-script|README\.md|CLAUDE\.md)
 
 <IfModule mod_headers.c>
   Header set X-Content-Type-Options "nosniff"
