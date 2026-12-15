@@ -138,7 +138,7 @@
       if (['radio', 'checkbox'].includes(el.type) || el.id === 'companyFax') continue;
       const f = el.closest('.f');
       if (el.type === 'file') {
-        const msg = checkFiles(el);
+        const msg = el.required && !el.files.length ? 'Please upload your pitch deck.' : checkFiles(el);
         if (msg) { f.querySelector('.err').textContent = msg; bad(f); }
         continue;
       }

@@ -163,7 +163,7 @@ function sendEmails_(id, v) {
     subject: 'We have received your Cohort 1 application (' + id + ')',
     body: ['Hello,', '', 'Thank you for applying to MMPL × MASA Startup Cohort 1. Your application number is ' + id + '.', '',
       'We review applications within 48 hours. If we would like to meet you, we will email you a slot for a 10-minute video interview.', '',
-      'Questions? Reply to this email.', '', 'Rahul Aulak', 'Program Lead, MMPL | MASA Forum'].join('\n')
+      'Questions? Reply to this email, write to connect@masaforum.com, or call our helpline on +91 96914 15416.', '', 'Rahul Aulak', 'Program Lead, MMPL | MASA Forum'].join('\n')
   });
 }
 

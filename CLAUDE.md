@@ -30,7 +30,7 @@ Payment is deliberately NOT on this page. The team contacts startups later and t
 - [x] Code pushed to `main`
 - [x] User pastes `Code.gs` into the sheet (Extensions > Apps Script), runs `setup`, deploys as Web app (Execute as: Me, Access: Anyone)
 - [x] Put the `/exec` URL in `config.js`, commit, push (doGet answers ok)
-- [ ] Paste the updated `Code.gs` (team emails now also go to connect@masaforum.com) and publish it as a New version
+- [ ] Paste the updated `Code.gs` (team emails now also go to connect@masaforum.com; founder email lists the helpline) and publish it as a New version
 - [ ] Create the subdomain in Hostinger and connect this repo through hPanel > Git, with auto-deploy and SSL
 - [ ] One real test application with a document. Check the row, the folder and both emails, then delete the test data
 - [ ] Recommended: make the repo private (Hostinger then needs its SSH key added under the repo's Deploy keys)
@@ -49,6 +49,7 @@ Light theme only, matching msmedidi.masaforum.com: cream backgrounds, navy text 
 - `submissionId` stops double submissions on retry, and links uploads to the right row. Keep it in the draft.
 - The application is saved first and documents upload after it, one by one, so a failed upload never loses an application.
 - File limits (10 MB each, 6 per startup, allowed types) are in both `app.js` and `Code.gs`. Change them together.
+- The pitch deck is required, but only the page checks it (`required` on `#docDeck`). The backend saves the application before any upload, so it cannot.
 - `cell_()` in `Code.gs` adds a leading `'` so form text can't become a formula. Keep it.
 - The script finds columns by heading. Reordering is fine, renaming breaks it.
 - After a `Code.gs` change: Deploy > Manage deployments > Edit > New version. "New deployment" changes the URL.
