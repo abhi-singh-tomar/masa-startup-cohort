@@ -45,6 +45,9 @@ To change a deadline, update all three: `config.js`, the text in `index.html` (a
 ## Look
 Light theme only, matching msmedidi.masaforum.com: cream backgrounds, navy text and buttons, gold accents. Fonts: Fraunces (headings), Plus Jakarta Sans (text). Colours are CSS variables at the top of `styles.css`.
 
+## Fees on the page
+Section `#fees` in `index.html`: ₹35,000 + 18% GST per startup (up to 2 co-founders), in two instalments of ₹17,500 + GST (₹20,650 each, ₹41,300 total). Second instalment is due after the week 4 review and waived if not passed. 25% scholarship makes it ₹26,250 + GST. The page only informs: no payment is collected on it. If the fee changes, update every figure in that section.
+
 ## Easy to break
 - `fetch` must keep `Content-Type: text/plain`. Apps Script doesn't answer CORS preflight requests.
 - `submissionId` stops double submissions on retry, and links uploads to the right row. Keep it in the draft.
