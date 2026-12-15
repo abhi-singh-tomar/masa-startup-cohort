@@ -6,7 +6,8 @@
  */
 const PARENT_FOLDER_ID = '12JDRTML8Lk59knjGo3OPO7yhcKvgQeZt'; // Drive: Startup Cohort 1 > Startup Applications
 const SHEET_NAME = 'Applications';
-const TEAM_EMAIL = 'rahul@masaforum.com';
+const TEAM_EMAIL = 'rahul@masaforum.com'; // founders' replies go here
+const NOTIFY_EMAILS = ['rahul@masaforum.com', 'connect@masaforum.com']; // told about every new application
 const CLOSES_AT = '2027-01-04T01:00:00+05:30'; // final deadline plus one hour for forms already open
 const MAX_FILE_BYTES = 10 * 1024 * 1024;
 const MAX_FILES = 6;
@@ -151,7 +152,7 @@ function startupFolder_(row) {
 function sendEmails_(id, v) {
   const sheetUrl = SpreadsheetApp.getActiveSpreadsheet().getUrl();
   MailApp.sendEmail({
-    to: TEAM_EMAIL, replyTo: v.mainEmail, name: 'MASA Startup Cohort 1',
+    to: NOTIFY_EMAILS.join(','), replyTo: v.mainEmail, name: 'MASA Startup Cohort 1',
     subject: oneLine_('New application ' + id + ': ' + v.startup),
     body: [v.startup + ' (' + v.oneliner + ')', v.track, '', 'Contact: ' + v.mainName + ', ' + v.mainPhone + ', ' + v.mainEmail, 'City: ' + v.city, 'Sector: ' + v.sector,
       'Revenue: ' + v.revenue, 'Founder video: ' + v.video, '', 'Full application: ' + sheetUrl].join('\n')

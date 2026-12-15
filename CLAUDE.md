@@ -30,6 +30,7 @@ Payment is deliberately NOT on this page. The team contacts startups later and t
 - [x] Code pushed to `main`
 - [x] User pastes `Code.gs` into the sheet (Extensions > Apps Script), runs `setup`, deploys as Web app (Execute as: Me, Access: Anyone)
 - [x] Put the `/exec` URL in `config.js`, commit, push (doGet answers ok)
+- [ ] Paste the updated `Code.gs` (team emails now also go to connect@masaforum.com) and publish it as a New version
 - [ ] Create the subdomain in Hostinger and connect this repo through hPanel > Git, with auto-deploy and SSL
 - [ ] One real test application with a document. Check the row, the folder and both emails, then delete the test data
 - [ ] Recommended: make the repo private (Hostinger then needs its SSH key added under the repo's Deploy keys)
@@ -39,6 +40,9 @@ The user wants the page live today.
 ## Dates on the page
 Apply by 20 Dec 2026 to start in week 1 · interviews up to 21 Dec · week 1 sessions 22–24 Dec · final deadline 3 Jan 2027, 11:59 pm IST · week 4 review 12–14 Jan · Funding Day 6 Apr 2027.
 To change a deadline, update all three: `config.js`, the text in `index.html` (and the "3 Jan" text in `app.js`), and `CLOSES_AT` in `Code.gs`.
+
+## Look
+Light theme only, matching msmedidi.masaforum.com: cream backgrounds, navy text and buttons, gold accents. Fonts: Fraunces (headings), Plus Jakarta Sans (text). Colours are CSS variables at the top of `styles.css`.
 
 ## Easy to break
 - `fetch` must keep `Content-Type: text/plain`. Apps Script doesn't answer CORS preflight requests.
